@@ -2,6 +2,7 @@
 A project management app inspired by Trello and Jira. Create projects, organize tasks on a Kanban board, track progress, and see your team's workload at a glance.
 
 TaskFlow is currently frontend only. It runs on realistic sample data and a simulated API, and is structured so a Node.js, Express and PostgreSQL backend can be added later without rewriting the UI.
+
 Features
 
 Dashboard
